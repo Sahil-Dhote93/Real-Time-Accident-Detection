@@ -16,11 +16,11 @@ from utils.general import non_max_suppression
 from utils.torch_utils import select_device
 
 # Twilio configuration
-account_sid = 'enter '
-auth_token = 'enter'
+account_sid = 'Enter your SID '
+auth_token = 'Enter your Token number'
 client = Client(account_sid, auth_token)
 FROM_NUMBER = 'Twilio Number'
-TO_NUMBER = '+enter'
+TO_NUMBER = 'Enter Ambulance number'
 
 # Get live location
 def get_location_link():
@@ -112,3 +112,4 @@ while True:
 
 cap.release()
 cv2.destroyAllWindows()
+
